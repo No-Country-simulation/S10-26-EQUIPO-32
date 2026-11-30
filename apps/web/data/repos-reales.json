@@ -7,15 +7,15 @@
     "categorias": [
       "autenticacion"
     ],
-    "stars": 37858,
-    "ultimaActualizacion": "2026-11-13T19:35:45Z",
+    "stars": 38139,
+    "ultimaActualizacion": "2026-11-30T17:33:54Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Java",
-    "issuesAbiertos": 3553,
+    "issuesAbiertos": 3683,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -53,15 +53,15 @@
     "categorias": [
       "autenticacion"
     ],
-    "stars": 28379,
+    "stars": 28392,
     "ultimaActualizacion": "2026-07-22T19:42:19Z",
     "licencia": "ISC",
     "lenguaje": "TypeScript",
-    "issuesAbiertos": 605,
+    "issuesAbiertos": 612,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -86,15 +86,15 @@
     "categorias": [
       "autenticacion"
     ],
-    "stars": 13957,
+    "stars": 14011,
     "ultimaActualizacion": "2026-07-29T09:30:37Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Go",
-    "issuesAbiertos": 241,
+    "issuesAbiertos": 242,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -119,15 +119,15 @@
     "categorias": [
       "autenticacion"
     ],
-    "stars": 29649,
-    "ultimaActualizacion": "2026-11-13T17:04:33Z",
+    "stars": 29775,
+    "ultimaActualizacion": "2026-11-30T12:46:23Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Go",
-    "issuesAbiertos": 121,
+    "issuesAbiertos": 74,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -154,15 +154,15 @@
       "base-de-datos",
       "autenticacion"
     ],
-    "stars": 114986,
-    "ultimaActualizacion": "2026-11-13T21:00:04Z",
+    "stars": 115673,
+    "ultimaActualizacion": "2026-11-30T19:05:40Z",
     "licencia": "Apache-2.0",
     "lenguaje": "TypeScript",
-    "issuesAbiertos": 1200,
+    "issuesAbiertos": 1365,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -202,15 +202,15 @@
       "ia",
       "busqueda"
     ],
-    "stars": 23670,
-    "ultimaActualizacion": "2026-11-13T09:12:29Z",
+    "stars": 23878,
+    "ultimaActualizacion": "2026-11-29T22:09:56Z",
     "licencia": "PostgreSQL",
     "lenguaje": "C",
-    "issuesAbiertos": 17,
+    "issuesAbiertos": 22,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -235,15 +235,15 @@
     "categorias": [
       "base-de-datos"
     ],
-    "stars": 47671,
-    "ultimaActualizacion": "2026-11-13T20:42:09Z",
+    "stars": 47813,
+    "ultimaActualizacion": "2026-11-30T18:52:44Z",
     "licencia": "Apache-2.0",
     "lenguaje": "TypeScript",
-    "issuesAbiertos": 2847,
+    "issuesAbiertos": 2760,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -269,15 +269,15 @@
     "categorias": [
       "base-de-datos"
     ],
-    "stars": 27705,
-    "ultimaActualizacion": "2026-11-13T20:47:06Z",
+    "stars": 27938,
+    "ultimaActualizacion": "2026-11-30T17:25:12Z",
     "licencia": "BSD-3-Clause",
     "lenguaje": "C",
-    "issuesAbiertos": 1039,
+    "issuesAbiertos": 1121,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -302,15 +302,15 @@
       "base-de-datos",
       "analitica"
     ],
-    "stars": 43044,
-    "ultimaActualizacion": "2026-11-13T20:45:13Z",
+    "stars": 43522,
+    "ultimaActualizacion": "2026-11-30T15:39:59Z",
     "licencia": "MIT",
     "lenguaje": "C++",
-    "issuesAbiertos": 1204,
+    "issuesAbiertos": 1342,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -335,15 +335,15 @@
     "categorias": [
       "pagos"
     ],
-    "stars": 45782,
-    "ultimaActualizacion": "2026-11-13T20:19:21Z",
+    "stars": 45947,
+    "ultimaActualizacion": "2026-11-30T18:45:55Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Rust",
-    "issuesAbiertos": 2367,
+    "issuesAbiertos": 2383,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -369,15 +369,15 @@
     "categorias": [
       "pagos"
     ],
-    "stars": 5854,
-    "ultimaActualizacion": "2026-11-13T16:43:04Z",
+    "stars": 5876,
+    "ultimaActualizacion": "2026-11-27T11:38:20Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Java",
-    "issuesAbiertos": 272,
+    "issuesAbiertos": 261,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -404,15 +404,15 @@
       "pagos",
       "analitica"
     ],
-    "stars": 10833,
-    "ultimaActualizacion": "2026-11-13T08:15:26Z",
+    "stars": 10940,
+    "ultimaActualizacion": "2026-11-30T16:16:34Z",
     "licencia": "AGPL-3.0",
     "lenguaje": "Go",
-    "issuesAbiertos": 17,
+    "issuesAbiertos": 18,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "rest",
@@ -437,15 +437,15 @@
     "categorias": [
       "pagos"
     ],
-    "stars": 4567,
-    "ultimaActualizacion": "2026-11-13T20:52:58Z",
+    "stars": 4585,
+    "ultimaActualizacion": "2026-11-30T18:11:54Z",
     "licencia": "MIT",
     "lenguaje": "TypeScript",
     "issuesAbiertos": 50,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -482,15 +482,15 @@
     "categorias": [
       "ia"
     ],
-    "stars": 186884,
-    "ultimaActualizacion": "2026-11-13T20:45:24Z",
+    "stars": 188635,
+    "ultimaActualizacion": "2026-11-29T18:03:39Z",
     "licencia": "MIT",
     "lenguaje": "Go",
-    "issuesAbiertos": 4652,
+    "issuesAbiertos": 4868,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "rest",
@@ -515,15 +515,15 @@
     "categorias": [
       "ia"
     ],
-    "stars": 149468,
-    "ultimaActualizacion": "2026-11-13T20:49:45Z",
+    "stars": 150194,
+    "ultimaActualizacion": "2026-11-30T08:21:22Z",
     "licencia": "MIT",
     "lenguaje": "Python",
-    "issuesAbiertos": 741,
+    "issuesAbiertos": 795,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -547,15 +547,15 @@
     "categorias": [
       "ia"
     ],
-    "stars": 168951,
-    "ultimaActualizacion": "2026-11-13T20:58:33Z",
+    "stars": 169435,
+    "ultimaActualizacion": "2026-11-30T19:01:39Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Python",
-    "issuesAbiertos": 1117,
+    "issuesAbiertos": 1232,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -581,15 +581,15 @@
       "ia",
       "busqueda"
     ],
-    "stars": 52894,
-    "ultimaActualizacion": "2026-11-13T20:34:33Z",
+    "stars": 53086,
+    "ultimaActualizacion": "2026-11-26T17:46:19Z",
     "licencia": "MIT",
     "lenguaje": "Python",
-    "issuesAbiertos": 1388,
+    "issuesAbiertos": 1637,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -613,15 +613,15 @@
     "categorias": [
       "ia"
     ],
-    "stars": 134863,
-    "ultimaActualizacion": "2026-11-13T20:27:51Z",
+    "stars": 136763,
+    "ultimaActualizacion": "2026-11-30T19:03:50Z",
     "licencia": "MIT",
     "lenguaje": "C++",
-    "issuesAbiertos": 2607,
+    "issuesAbiertos": 2729,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -645,15 +645,15 @@
     "categorias": [
       "analitica"
     ],
-    "stars": 29842,
-    "ultimaActualizacion": "2026-11-13T20:22:54Z",
+    "stars": 29977,
+    "ultimaActualizacion": "2026-11-30T19:03:32Z",
     "licencia": "AGPL-3.0",
     "lenguaje": "Elixir",
-    "issuesAbiertos": 54,
+    "issuesAbiertos": 52,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -679,15 +679,15 @@
     "categorias": [
       "analitica"
     ],
-    "stars": 22028,
-    "ultimaActualizacion": "2026-11-13T18:30:04Z",
+    "stars": 22075,
+    "ultimaActualizacion": "2026-11-30T18:22:57Z",
     "licencia": "GPL-3.0",
     "lenguaje": "PHP",
-    "issuesAbiertos": 2556,
+    "issuesAbiertos": 2388,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -713,15 +713,15 @@
     "categorias": [
       "analitica"
     ],
-    "stars": 40120,
-    "ultimaActualizacion": "2026-11-12T23:12:03Z",
+    "stars": 40495,
+    "ultimaActualizacion": "2026-11-29T02:50:36Z",
     "licencia": "MIT",
     "lenguaje": "TypeScript",
-    "issuesAbiertos": 125,
+    "issuesAbiertos": 151,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -747,15 +747,15 @@
     "categorias": [
       "busqueda"
     ],
-    "stars": 27130,
-    "ultimaActualizacion": "2026-11-13T10:01:09Z",
+    "stars": 27192,
+    "ultimaActualizacion": "2026-11-27T12:06:31Z",
     "licencia": "GPL-3.0",
     "lenguaje": "C++",
-    "issuesAbiertos": 931,
+    "issuesAbiertos": 950,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -781,15 +781,15 @@
       "busqueda",
       "analitica"
     ],
-    "stars": 14007,
-    "ultimaActualizacion": "2026-11-13T20:04:51Z",
+    "stars": 14096,
+    "ultimaActualizacion": "2026-11-30T17:27:25Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Java",
-    "issuesAbiertos": 3373,
+    "issuesAbiertos": 3397,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -815,15 +815,15 @@
       "busqueda",
       "ia"
     ],
-    "stars": 35539,
-    "ultimaActualizacion": "2026-11-13T20:54:39Z",
+    "stars": 35799,
+    "ultimaActualizacion": "2026-11-30T18:38:56Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Rust",
-    "issuesAbiertos": 794,
+    "issuesAbiertos": 880,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -849,7 +849,7 @@
     "categorias": [
       "busqueda"
     ],
-    "stars": 21379,
+    "stars": 21400,
     "ultimaActualizacion": "2026-11-10T19:05:33Z",
     "licencia": "MPL-2.0",
     "lenguaje": "Rust",
@@ -857,7 +857,7 @@
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -882,15 +882,15 @@
     "categorias": [
       "autenticacion"
     ],
-    "stars": 14929,
-    "ultimaActualizacion": "2026-11-13T09:00:25Z",
+    "stars": 15009,
+    "ultimaActualizacion": "2026-11-30T14:25:05Z",
     "licencia": "MPL-2.0",
     "lenguaje": "TypeScript",
-    "issuesAbiertos": 130,
+    "issuesAbiertos": 113,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -930,15 +930,15 @@
     "categorias": [
       "autenticacion"
     ],
-    "stars": 15575,
-    "ultimaActualizacion": "2026-11-13T14:14:52Z",
+    "stars": 15684,
+    "ultimaActualizacion": "2026-11-30T16:39:16Z",
     "licencia": "AGPL-3.0",
     "lenguaje": "Go",
-    "issuesAbiertos": 1380,
+    "issuesAbiertos": 1403,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -978,15 +978,15 @@
     "categorias": [
       "autenticacion"
     ],
-    "stars": 14844,
-    "ultimaActualizacion": "2026-11-11T11:37:17Z",
+    "stars": 14991,
+    "ultimaActualizacion": "2026-11-30T18:20:28Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Go",
-    "issuesAbiertos": 102,
+    "issuesAbiertos": 94,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -1026,7 +1026,7 @@
     "categorias": [
       "autenticacion"
     ],
-    "stars": 17663,
+    "stars": 17689,
     "ultimaActualizacion": "2026-07-29T09:30:11Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Go",
@@ -1034,7 +1034,7 @@
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "rest",
@@ -1072,15 +1072,15 @@
     "categorias": [
       "autenticacion"
     ],
-    "stars": 30740,
-    "ultimaActualizacion": "2026-11-13T19:11:00Z",
+    "stars": 30943,
+    "ultimaActualizacion": "2026-11-30T18:15:15Z",
     "licencia": "MIT",
     "lenguaje": "TypeScript",
-    "issuesAbiertos": 969,
+    "issuesAbiertos": 1008,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -1120,15 +1120,15 @@
     "categorias": [
       "autenticacion"
     ],
-    "stars": 11257,
-    "ultimaActualizacion": "2026-11-13T11:15:40Z",
+    "stars": 11283,
+    "ultimaActualizacion": "2026-11-30T04:03:42Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Go",
-    "issuesAbiertos": 534,
+    "issuesAbiertos": 547,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -1168,15 +1168,15 @@
     "categorias": [
       "autenticacion"
     ],
-    "stars": 9072,
-    "ultimaActualizacion": "2026-11-13T15:03:13Z",
+    "stars": 9080,
+    "ultimaActualizacion": "2026-11-30T10:45:38Z",
     "licencia": "AGPL-3.0",
     "lenguaje": "Go",
-    "issuesAbiertos": 74,
+    "issuesAbiertos": 81,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -1214,15 +1214,15 @@
     "categorias": [
       "autenticacion"
     ],
-    "stars": 15369,
-    "ultimaActualizacion": "2026-11-08T19:26:49Z",
+    "stars": 15421,
+    "ultimaActualizacion": "2026-11-28T03:48:22Z",
     "licencia": "MIT",
     "lenguaje": "Go",
-    "issuesAbiertos": 287,
+    "issuesAbiertos": 305,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -1260,15 +1260,15 @@
     "categorias": [
       "autenticacion"
     ],
-    "stars": 10295,
-    "ultimaActualizacion": "2026-11-13T20:02:57Z",
+    "stars": 10542,
+    "ultimaActualizacion": "2026-11-30T12:43:10Z",
     "licencia": "BSD-2-Clause",
     "lenguaje": "Go",
-    "issuesAbiertos": 90,
+    "issuesAbiertos": 85,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -1304,15 +1304,15 @@
     "categorias": [
       "autenticacion"
     ],
-    "stars": 7881,
-    "ultimaActualizacion": "2026-11-12T14:14:59Z",
+    "stars": 7903,
+    "ultimaActualizacion": "2026-11-30T18:07:37Z",
     "licencia": "MIT",
     "lenguaje": "TypeScript",
     "issuesAbiertos": 0,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -1352,15 +1352,15 @@
     "categorias": [
       "autenticacion"
     ],
-    "stars": 20495,
-    "ultimaActualizacion": "2026-11-04T17:03:34Z",
+    "stars": 20522,
+    "ultimaActualizacion": "2026-11-25T18:28:32Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Go",
-    "issuesAbiertos": 42,
+    "issuesAbiertos": 39,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -1400,15 +1400,15 @@
     "categorias": [
       "autenticacion"
     ],
-    "stars": 6141,
-    "ultimaActualizacion": "2026-11-13T18:57:26Z",
+    "stars": 6222,
+    "ultimaActualizacion": "2026-11-30T19:07:13Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Go",
-    "issuesAbiertos": 255,
+    "issuesAbiertos": 259,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -1446,15 +1446,15 @@
     "categorias": [
       "autenticacion"
     ],
-    "stars": 7216,
-    "ultimaActualizacion": "2026-11-13T17:20:15Z",
+    "stars": 7251,
+    "ultimaActualizacion": "2026-11-27T13:35:18Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Go",
-    "issuesAbiertos": 183,
+    "issuesAbiertos": 206,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -1493,15 +1493,15 @@
     "categorias": [
       "base-de-datos"
     ],
-    "stars": 36274,
-    "ultimaActualizacion": "2026-11-13T18:11:33Z",
+    "stars": 36468,
+    "ultimaActualizacion": "2026-11-30T18:54:23Z",
     "licencia": "Apache-2.0",
     "lenguaje": "TypeScript",
-    "issuesAbiertos": 2054,
+    "issuesAbiertos": 2098,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -1541,15 +1541,15 @@
     "categorias": [
       "base-de-datos"
     ],
-    "stars": 36672,
-    "ultimaActualizacion": "2026-11-12T12:06:28Z",
+    "stars": 36682,
+    "ultimaActualizacion": "2026-11-30T13:19:23Z",
     "licencia": "MIT",
     "lenguaje": "TypeScript",
-    "issuesAbiertos": 744,
+    "issuesAbiertos": 779,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -1589,15 +1589,15 @@
     "categorias": [
       "base-de-datos"
     ],
-    "stars": 30348,
-    "ultimaActualizacion": "2026-11-12T01:32:04Z",
+    "stars": 30351,
+    "ultimaActualizacion": "2026-11-26T14:56:49Z",
     "licencia": "MIT",
     "lenguaje": "TypeScript",
-    "issuesAbiertos": 1114,
+    "issuesAbiertos": 1126,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -1637,15 +1637,15 @@
     "categorias": [
       "base-de-datos"
     ],
-    "stars": 23330,
+    "stars": 23447,
     "ultimaActualizacion": "2026-08-31T11:03:14Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Rust",
-    "issuesAbiertos": 590,
+    "issuesAbiertos": 591,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -1684,15 +1684,15 @@
     "categorias": [
       "base-de-datos"
     ],
-    "stars": 17326,
-    "ultimaActualizacion": "2026-11-07T09:15:44Z",
+    "stars": 17415,
+    "ultimaActualizacion": "2026-11-20T12:18:08Z",
     "licencia": "MIT",
     "lenguaje": "C",
-    "issuesAbiertos": 486,
+    "issuesAbiertos": 502,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -1732,15 +1732,15 @@
     "categorias": [
       "base-de-datos"
     ],
-    "stars": 10151,
-    "ultimaActualizacion": "2026-11-13T16:43:44Z",
+    "stars": 10173,
+    "ultimaActualizacion": "2026-11-27T20:40:45Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Java",
-    "issuesAbiertos": 590,
+    "issuesAbiertos": 584,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -1779,15 +1779,15 @@
       "base-de-datos",
       "analitica"
     ],
-    "stars": 50916,
-    "ultimaActualizacion": "2026-11-13T20:59:27Z",
+    "stars": 51262,
+    "ultimaActualizacion": "2026-11-30T19:07:22Z",
     "licencia": "Apache-2.0",
     "lenguaje": "C++",
-    "issuesAbiertos": 9054,
+    "issuesAbiertos": 9637,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "rest",
@@ -1826,15 +1826,15 @@
     "categorias": [
       "base-de-datos"
     ],
-    "stars": 52603,
-    "ultimaActualizacion": "2026-11-13T15:35:08Z",
+    "stars": 52686,
+    "ultimaActualizacion": "2026-11-30T17:32:56Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Go",
-    "issuesAbiertos": 466,
+    "issuesAbiertos": 576,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -1872,15 +1872,15 @@
     "categorias": [
       "base-de-datos"
     ],
-    "stars": 21419,
-    "ultimaActualizacion": "2026-11-13T20:16:42Z",
+    "stars": 21438,
+    "ultimaActualizacion": "2026-11-30T18:01:22Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Go",
-    "issuesAbiertos": 1153,
+    "issuesAbiertos": 1187,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -1919,15 +1919,15 @@
       "base-de-datos",
       "analitica"
     ],
-    "stars": 17528,
-    "ultimaActualizacion": "2026-11-13T20:24:23Z",
+    "stars": 17561,
+    "ultimaActualizacion": "2026-11-30T18:56:08Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Java",
-    "issuesAbiertos": 1474,
+    "issuesAbiertos": 1644,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -1965,15 +1965,15 @@
     "categorias": [
       "base-de-datos"
     ],
-    "stars": 27757,
-    "ultimaActualizacion": "2026-11-13T18:35:45Z",
+    "stars": 27772,
+    "ultimaActualizacion": "2026-11-30T17:22:29Z",
     "licencia": "MIT",
     "lenguaje": "Haskell",
-    "issuesAbiertos": 411,
+    "issuesAbiertos": 402,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -2011,15 +2011,15 @@
     "categorias": [
       "base-de-datos"
     ],
-    "stars": 14353,
-    "ultimaActualizacion": "2026-11-13T15:40:54Z",
+    "stars": 14389,
+    "ultimaActualizacion": "2026-11-30T15:05:34Z",
     "licencia": "MIT",
     "lenguaje": "TypeScript",
-    "issuesAbiertos": 201,
+    "issuesAbiertos": 229,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "rest",
@@ -2045,15 +2045,15 @@
     "categorias": [
       "base-de-datos"
     ],
-    "stars": 12091,
-    "ultimaActualizacion": "2026-11-13T21:00:40Z",
+    "stars": 12106,
+    "ultimaActualizacion": "2026-11-30T19:07:45Z",
     "licencia": "MIT",
     "lenguaje": "C#",
-    "issuesAbiertos": 99,
+    "issuesAbiertos": 104,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -2091,15 +2091,15 @@
     "categorias": [
       "pagos"
     ],
-    "stars": 7920,
-    "ultimaActualizacion": "2026-11-12T18:25:40Z",
+    "stars": 7941,
+    "ultimaActualizacion": "2026-11-30T14:24:25Z",
     "licencia": "MIT",
     "lenguaje": "C#",
-    "issuesAbiertos": 81,
+    "issuesAbiertos": 86,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -2124,15 +2124,15 @@
     "categorias": [
       "pagos"
     ],
-    "stars": 23571,
-    "ultimaActualizacion": "2026-11-13T17:47:33Z",
+    "stars": 23621,
+    "ultimaActualizacion": "2026-11-30T14:08:11Z",
     "licencia": "BSD-3-Clause",
     "lenguaje": "Python",
-    "issuesAbiertos": 307,
+    "issuesAbiertos": 321,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -2172,15 +2172,15 @@
     "categorias": [
       "pagos"
     ],
-    "stars": 15835,
-    "ultimaActualizacion": "2026-11-13T19:45:04Z",
+    "stars": 15860,
+    "ultimaActualizacion": "2026-11-30T19:07:35Z",
     "licencia": "BSD-3-Clause",
     "lenguaje": "Ruby",
-    "issuesAbiertos": 214,
+    "issuesAbiertos": 230,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "rest",
@@ -2220,15 +2220,15 @@
       "pagos",
       "analitica"
     ],
-    "stars": 2445,
-    "ultimaActualizacion": "2026-11-13T19:17:57Z",
+    "stars": 2479,
+    "ultimaActualizacion": "2026-11-30T11:56:25Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Go",
-    "issuesAbiertos": 79,
+    "issuesAbiertos": 94,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -2268,15 +2268,15 @@
     "categorias": [
       "pagos"
     ],
-    "stars": 2060,
-    "ultimaActualizacion": "2026-11-13T20:57:45Z",
+    "stars": 2062,
+    "ultimaActualizacion": "2026-11-30T17:15:01Z",
     "licencia": "MIT",
     "lenguaje": "Python",
-    "issuesAbiertos": 36,
+    "issuesAbiertos": 40,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -2316,15 +2316,15 @@
     "categorias": [
       "pagos"
     ],
-    "stars": 2652,
-    "ultimaActualizacion": "2026-11-13T20:54:47Z",
+    "stars": 2656,
+    "ultimaActualizacion": "2026-11-30T17:14:25Z",
     "licencia": "MIT",
     "lenguaje": "Go",
-    "issuesAbiertos": 13,
+    "issuesAbiertos": 16,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -2350,15 +2350,15 @@
     "categorias": [
       "pagos"
     ],
-    "stars": 605,
-    "ultimaActualizacion": "2026-11-04T19:50:03Z",
+    "stars": 604,
+    "ultimaActualizacion": "2026-11-23T09:41:54Z",
     "licencia": "BSD-2-Clause",
     "lenguaje": "PHP",
-    "issuesAbiertos": 0,
+    "issuesAbiertos": 1,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -2399,14 +2399,14 @@
       "pagos"
     ],
     "stars": 139,
-    "ultimaActualizacion": "2026-11-13T11:22:24Z",
+    "ultimaActualizacion": "2026-11-30T18:23:34Z",
     "licencia": "MIT",
     "lenguaje": "TypeScript",
-    "issuesAbiertos": 31,
+    "issuesAbiertos": 34,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -2444,7 +2444,7 @@
     "categorias": [
       "pagos"
     ],
-    "stars": 6067,
+    "stars": 6066,
     "ultimaActualizacion": "2026-07-10T22:16:37Z",
     "licencia": "MIT",
     "lenguaje": "PHP",
@@ -2452,7 +2452,7 @@
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -2491,15 +2491,15 @@
     "categorias": [
       "pagos"
     ],
-    "stars": 8217,
-    "ultimaActualizacion": "2026-11-13T14:12:46Z",
+    "stars": 8218,
+    "ultimaActualizacion": "2026-11-30T17:39:35Z",
     "licencia": "MIT",
     "lenguaje": "Go",
-    "issuesAbiertos": 919,
+    "issuesAbiertos": 932,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -2539,15 +2539,15 @@
     "categorias": [
       "pagos"
     ],
-    "stars": 4603,
+    "stars": 4599,
     "ultimaActualizacion": "2026-10-22T00:23:49Z",
     "licencia": "MIT",
     "lenguaje": "Ruby",
-    "issuesAbiertos": 37,
+    "issuesAbiertos": 6,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -2572,15 +2572,15 @@
     "categorias": [
       "pagos"
     ],
-    "stars": 8571,
-    "ultimaActualizacion": "2026-11-13T18:55:42Z",
+    "stars": 8577,
+    "ultimaActualizacion": "2026-11-30T02:08:50Z",
     "licencia": "MIT",
     "lenguaje": "PHP",
-    "issuesAbiertos": 250,
+    "issuesAbiertos": 261,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -2620,15 +2620,15 @@
     "categorias": [
       "pagos"
     ],
-    "stars": 28369,
-    "ultimaActualizacion": "2026-11-12T12:23:16Z",
+    "stars": 28437,
+    "ultimaActualizacion": "2026-11-25T11:23:38Z",
     "licencia": "MIT",
     "lenguaje": "PHP",
     "issuesAbiertos": 29,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -2668,15 +2668,15 @@
     "categorias": [
       "ia"
     ],
-    "stars": 96870,
-    "ultimaActualizacion": "2026-11-13T20:36:09Z",
+    "stars": 97912,
+    "ultimaActualizacion": "2026-11-30T18:45:47Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Python",
-    "issuesAbiertos": 10326,
+    "issuesAbiertos": 11444,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -2714,15 +2714,15 @@
     "categorias": [
       "ia"
     ],
-    "stars": 34918,
-    "ultimaActualizacion": "2026-11-13T20:11:34Z",
+    "stars": 34991,
+    "ultimaActualizacion": "2026-11-30T15:56:05Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Python",
-    "issuesAbiertos": 1587,
+    "issuesAbiertos": 1648,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -2760,15 +2760,15 @@
     "categorias": [
       "ia"
     ],
-    "stars": 64424,
-    "ultimaActualizacion": "2026-11-13T20:38:29Z",
+    "stars": 64461,
+    "ultimaActualizacion": "2026-11-26T05:31:44Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Python",
-    "issuesAbiertos": 240,
+    "issuesAbiertos": 342,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -2808,15 +2808,15 @@
     "categorias": [
       "ia"
     ],
-    "stars": 60861,
-    "ultimaActualizacion": "2026-11-13T18:43:21Z",
+    "stars": 61388,
+    "ultimaActualizacion": "2026-11-30T14:37:10Z",
     "licencia": "MIT",
     "lenguaje": "Python",
-    "issuesAbiertos": 1262,
+    "issuesAbiertos": 1375,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -2857,15 +2857,15 @@
       "ia",
       "busqueda"
     ],
-    "stars": 27003,
-    "ultimaActualizacion": "2026-11-13T12:05:35Z",
+    "stars": 27139,
+    "ultimaActualizacion": "2026-11-30T14:45:01Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Python",
-    "issuesAbiertos": 145,
+    "issuesAbiertos": 180,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -2906,15 +2906,15 @@
       "ia",
       "analitica"
     ],
-    "stars": 28792,
-    "ultimaActualizacion": "2026-11-13T20:53:05Z",
+    "stars": 29036,
+    "ultimaActualizacion": "2026-11-30T18:17:03Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Python",
-    "issuesAbiertos": 2220,
+    "issuesAbiertos": 2306,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -2954,15 +2954,15 @@
     "categorias": [
       "ia"
     ],
-    "stars": 44285,
-    "ultimaActualizacion": "2026-11-13T19:55:39Z",
+    "stars": 44415,
+    "ultimaActualizacion": "2026-11-30T16:45:11Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Python",
-    "issuesAbiertos": 3778,
+    "issuesAbiertos": 3925,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -3002,15 +3002,15 @@
     "categorias": [
       "ia"
     ],
-    "stars": 55165,
-    "ultimaActualizacion": "2026-11-13T07:04:38Z",
+    "stars": 55705,
+    "ultimaActualizacion": "2026-11-30T14:28:28Z",
     "licencia": "MIT",
     "lenguaje": "C++",
-    "issuesAbiertos": 367,
+    "issuesAbiertos": 372,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -3050,15 +3050,15 @@
     "categorias": [
       "ia"
     ],
-    "stars": 79445,
-    "ultimaActualizacion": "2026-11-13T20:00:02Z",
+    "stars": 80550,
+    "ultimaActualizacion": "2026-11-30T16:58:23Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Python",
-    "issuesAbiertos": 505,
+    "issuesAbiertos": 585,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -3096,15 +3096,15 @@
     "categorias": [
       "ia"
     ],
-    "stars": 44913,
-    "ultimaActualizacion": "2026-11-13T20:13:21Z",
+    "stars": 45624,
+    "ultimaActualizacion": "2026-11-30T17:25:38Z",
     "licencia": "MIT",
     "lenguaje": "Python",
-    "issuesAbiertos": 478,
+    "issuesAbiertos": 513,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -3142,15 +3142,15 @@
     "categorias": [
       "ia"
     ],
-    "stars": 28763,
-    "ultimaActualizacion": "2026-11-13T16:16:44Z",
+    "stars": 28818,
+    "ultimaActualizacion": "2026-11-30T16:19:13Z",
     "licencia": "MIT",
     "lenguaje": "C#",
-    "issuesAbiertos": 344,
+    "issuesAbiertos": 422,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -3176,15 +3176,15 @@
     "categorias": [
       "ia"
     ],
-    "stars": 50354,
-    "ultimaActualizacion": "2026-11-13T18:13:28Z",
+    "stars": 50631,
+    "ultimaActualizacion": "2026-11-30T17:33:07Z",
     "licencia": "MIT",
     "lenguaje": "Go",
-    "issuesAbiertos": 195,
+    "issuesAbiertos": 236,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -3222,15 +3222,15 @@
     "categorias": [
       "ia"
     ],
-    "stars": 21194,
-    "ultimaActualizacion": "2026-11-13T21:00:22Z",
+    "stars": 21472,
+    "ultimaActualizacion": "2026-11-30T19:06:08Z",
     "licencia": "MIT",
     "lenguaje": "Python",
-    "issuesAbiertos": 1967,
+    "issuesAbiertos": 2279,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -3268,15 +3268,15 @@
     "categorias": [
       "analitica"
     ],
-    "stars": 77885,
-    "ultimaActualizacion": "2026-11-13T20:55:41Z",
+    "stars": 78350,
+    "ultimaActualizacion": "2026-11-30T19:07:47Z",
     "licencia": "AGPL-3.0",
-    "lenguaje": "TypeScript",
-    "issuesAbiertos": 3292,
+    "lenguaje": "Go",
+    "issuesAbiertos": 3270,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -3315,15 +3315,15 @@
     "categorias": [
       "analitica"
     ],
-    "stars": 75517,
-    "ultimaActualizacion": "2026-11-13T19:41:36Z",
+    "stars": 75747,
+    "ultimaActualizacion": "2026-11-30T19:04:12Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Python",
-    "issuesAbiertos": 663,
+    "issuesAbiertos": 637,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -3363,15 +3363,15 @@
     "categorias": [
       "analitica"
     ],
-    "stars": 28883,
-    "ultimaActualizacion": "2026-11-10T17:38:46Z",
+    "stars": 28914,
+    "ultimaActualizacion": "2026-11-30T10:56:51Z",
     "licencia": "BSD-2-Clause",
     "lenguaje": "TypeScript",
-    "issuesAbiertos": 776,
+    "issuesAbiertos": 784,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "rest",
@@ -3411,15 +3411,15 @@
     "categorias": [
       "analitica"
     ],
-    "stars": 5135,
-    "ultimaActualizacion": "2026-11-13T12:25:39Z",
+    "stars": 5146,
+    "ultimaActualizacion": "2026-11-30T18:22:15Z",
     "licencia": "MIT",
     "lenguaje": "TypeScript",
-    "issuesAbiertos": 52,
+    "issuesAbiertos": 82,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -3460,15 +3460,15 @@
       "analitica",
       "base-de-datos"
     ],
-    "stars": 14096,
-    "ultimaActualizacion": "2026-11-13T15:33:48Z",
+    "stars": 14100,
+    "ultimaActualizacion": "2026-11-30T18:08:15Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Java",
-    "issuesAbiertos": 763,
+    "issuesAbiertos": 762,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "rest",
@@ -3508,15 +3508,15 @@
       "analitica",
       "base-de-datos"
     ],
-    "stars": 6176,
-    "ultimaActualizacion": "2026-11-13T16:06:56Z",
+    "stars": 6177,
+    "ultimaActualizacion": "2026-11-30T13:22:52Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Java",
-    "issuesAbiertos": 1284,
+    "issuesAbiertos": 1261,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "rest",
@@ -3554,15 +3554,15 @@
     "categorias": [
       "analitica"
     ],
-    "stars": 7117,
-    "ultimaActualizacion": "2026-11-13T20:59:51Z",
+    "stars": 7155,
+    "ultimaActualizacion": "2026-11-29T19:38:53Z",
     "licencia": "MIT",
     "lenguaje": "TypeScript",
-    "issuesAbiertos": 38,
+    "issuesAbiertos": 44,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -3602,15 +3602,15 @@
     "categorias": [
       "analitica"
     ],
-    "stars": 67590,
-    "ultimaActualizacion": "2026-11-13T20:58:41Z",
+    "stars": 68052,
+    "ultimaActualizacion": "2026-11-30T17:56:31Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Go",
-    "issuesAbiertos": 1096,
+    "issuesAbiertos": 1179,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "rest",
@@ -3649,15 +3649,15 @@
     "categorias": [
       "analitica"
     ],
-    "stars": 7765,
-    "ultimaActualizacion": "2026-11-13T20:56:55Z",
+    "stars": 7823,
+    "ultimaActualizacion": "2026-11-30T17:13:30Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Go",
-    "issuesAbiertos": 721,
+    "issuesAbiertos": 709,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -3695,15 +3695,15 @@
     "categorias": [
       "analitica"
     ],
-    "stars": 14165,
-    "ultimaActualizacion": "2026-11-13T20:37:38Z",
+    "stars": 14230,
+    "ultimaActualizacion": "2026-11-30T09:19:11Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Rust",
-    "issuesAbiertos": 1915,
+    "issuesAbiertos": 2008,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -3741,15 +3741,15 @@
     "categorias": [
       "analitica"
     ],
-    "stars": 7296,
-    "ultimaActualizacion": "2026-11-09T13:30:38Z",
+    "stars": 7340,
+    "ultimaActualizacion": "2026-11-25T13:49:42Z",
     "licencia": "AGPL-3.0",
     "lenguaje": "TypeScript",
-    "issuesAbiertos": 48,
+    "issuesAbiertos": 64,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -3788,15 +3788,15 @@
     "categorias": [
       "analitica"
     ],
-    "stars": 1871,
-    "ultimaActualizacion": "2026-11-06T15:54:46Z",
+    "stars": 1885,
+    "ultimaActualizacion": "2026-11-30T10:22:29Z",
     "licencia": "AGPL-3.0",
     "lenguaje": "C#",
-    "issuesAbiertos": 61,
+    "issuesAbiertos": 60,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "rest",
@@ -3822,15 +3822,15 @@
     "categorias": [
       "analitica"
     ],
-    "stars": 22870,
-    "ultimaActualizacion": "2026-11-13T21:00:34Z",
+    "stars": 23020,
+    "ultimaActualizacion": "2026-11-30T19:05:12Z",
     "licencia": "MPL-2.0",
     "lenguaje": "Rust",
-    "issuesAbiertos": 2575,
+    "issuesAbiertos": 2597,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -3868,15 +3868,15 @@
     "categorias": [
       "busqueda"
     ],
-    "stars": 1701,
-    "ultimaActualizacion": "2026-11-13T19:35:05Z",
+    "stars": 1711,
+    "ultimaActualizacion": "2026-11-30T01:32:37Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Java",
-    "issuesAbiertos": 288,
+    "issuesAbiertos": 287,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "rest",
@@ -3916,15 +3916,15 @@
     "categorias": [
       "busqueda"
     ],
-    "stars": 3610,
-    "ultimaActualizacion": "2026-11-13T20:54:10Z",
+    "stars": 3620,
+    "ultimaActualizacion": "2026-11-30T15:55:31Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Java",
-    "issuesAbiertos": 2745,
+    "issuesAbiertos": 2737,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -3962,15 +3962,15 @@
     "categorias": [
       "busqueda"
     ],
-    "stars": 11795,
-    "ultimaActualizacion": "2026-11-13T20:03:24Z",
+    "stars": 11832,
+    "ultimaActualizacion": "2026-11-30T18:38:26Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Rust",
-    "issuesAbiertos": 860,
+    "issuesAbiertos": 854,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -4008,15 +4008,15 @@
     "categorias": [
       "busqueda"
     ],
-    "stars": 16436,
-    "ultimaActualizacion": "2026-11-11T23:01:25Z",
+    "stars": 16510,
+    "ultimaActualizacion": "2026-11-30T14:46:27Z",
     "licencia": "MIT",
     "lenguaje": "Rust",
-    "issuesAbiertos": 523,
+    "issuesAbiertos": 549,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -4057,15 +4057,15 @@
       "busqueda",
       "ia"
     ],
-    "stars": 46654,
-    "ultimaActualizacion": "2026-11-13T18:05:07Z",
+    "stars": 46768,
+    "ultimaActualizacion": "2026-11-30T19:00:26Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Go",
-    "issuesAbiertos": 1499,
+    "issuesAbiertos": 1555,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -4106,15 +4106,15 @@
       "busqueda",
       "ia"
     ],
-    "stars": 29681,
-    "ultimaActualizacion": "2026-11-07T04:52:06Z",
+    "stars": 29809,
+    "ultimaActualizacion": "2026-11-28T02:53:25Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Rust",
-    "issuesAbiertos": 978,
+    "issuesAbiertos": 1005,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -4154,15 +4154,15 @@
     "categorias": [
       "busqueda"
     ],
-    "stars": 12082,
-    "ultimaActualizacion": "2026-11-13T19:37:20Z",
+    "stars": 12110,
+    "ultimaActualizacion": "2026-11-30T16:15:41Z",
     "licencia": "GPL-3.0",
     "lenguaje": "C++",
-    "issuesAbiertos": 665,
+    "issuesAbiertos": 667,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -4201,15 +4201,15 @@
       "busqueda",
       "base-de-datos"
     ],
-    "stars": 9511,
-    "ultimaActualizacion": "2026-11-13T20:29:13Z",
+    "stars": 9577,
+    "ultimaActualizacion": "2026-11-30T18:52:39Z",
     "licencia": "AGPL-3.0",
     "lenguaje": "Rust",
-    "issuesAbiertos": 309,
+    "issuesAbiertos": 267,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -4249,15 +4249,15 @@
     "categorias": [
       "busqueda"
     ],
-    "stars": 7180,
-    "ultimaActualizacion": "2026-11-13T16:16:47Z",
+    "stars": 7202,
+    "ultimaActualizacion": "2026-11-30T18:39:21Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Java",
-    "issuesAbiertos": 262,
+    "issuesAbiertos": 276,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -4297,15 +4297,15 @@
       "busqueda",
       "ia"
     ],
-    "stars": 11894,
-    "ultimaActualizacion": "2026-11-13T21:00:47Z",
+    "stars": 12006,
+    "ultimaActualizacion": "2026-11-30T19:05:49Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Rust",
-    "issuesAbiertos": 687,
+    "issuesAbiertos": 606,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -4344,15 +4344,15 @@
       "busqueda",
       "ia"
     ],
-    "stars": 41612,
-    "ultimaActualizacion": "2026-11-13T16:23:35Z",
+    "stars": 41984,
+    "ultimaActualizacion": "2026-11-30T17:53:44Z",
     "licencia": "MIT",
     "lenguaje": "C++",
-    "issuesAbiertos": 389,
+    "issuesAbiertos": 415,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -4389,15 +4389,15 @@
     "categorias": [
       "busqueda"
     ],
-    "stars": 39525,
-    "ultimaActualizacion": "2026-11-13T13:16:16Z",
+    "stars": 40045,
+    "ultimaActualizacion": "2026-11-30T06:59:32Z",
     "licencia": "AGPL-3.0",
     "lenguaje": "Python",
-    "issuesAbiertos": 214,
+    "issuesAbiertos": 213,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
@@ -4436,15 +4436,15 @@
       "busqueda",
       "ia"
     ],
-    "stars": 13382,
-    "ultimaActualizacion": "2026-11-13T13:30:56Z",
+    "stars": 13754,
+    "ultimaActualizacion": "2026-11-30T13:00:39Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Python",
-    "issuesAbiertos": 12,
+    "issuesAbiertos": 15,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -4484,15 +4484,15 @@
     "categorias": [
       "autenticacion"
     ],
-    "stars": 5562,
-    "ultimaActualizacion": "2026-11-13T07:45:25Z",
+    "stars": 5602,
+    "ultimaActualizacion": "2026-11-30T04:05:56Z",
     "licencia": "MPL-2.0",
     "lenguaje": "Rust",
-    "issuesAbiertos": 285,
+    "issuesAbiertos": 286,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -4532,15 +4532,15 @@
     "categorias": [
       "pagos"
     ],
-    "stars": 5350,
-    "ultimaActualizacion": "2026-11-12T21:59:41Z",
+    "stars": 5347,
+    "ultimaActualizacion": "2026-11-27T22:57:13Z",
     "licencia": "BSD-3-Clause",
     "lenguaje": "Ruby",
-    "issuesAbiertos": 73,
+    "issuesAbiertos": 82,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -4566,15 +4566,15 @@
     "categorias": [
       "analitica"
     ],
-    "stars": 47470,
-    "ultimaActualizacion": "2026-11-13T19:13:01Z",
+    "stars": 47764,
+    "ultimaActualizacion": "2026-11-30T19:03:42Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Python",
-    "issuesAbiertos": 1934,
+    "issuesAbiertos": 1983,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "sdk",
@@ -4615,15 +4615,15 @@
       "analitica",
       "base-de-datos"
     ],
-    "stars": 13512,
-    "ultimaActualizacion": "2026-11-13T17:20:13Z",
+    "stars": 13560,
+    "ultimaActualizacion": "2026-11-30T13:01:26Z",
     "licencia": "Apache-2.0",
     "lenguaje": "Java",
-    "issuesAbiertos": 2758,
+    "issuesAbiertos": 2815,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "rest",
@@ -4649,15 +4649,15 @@
     "categorias": [
       "busqueda"
     ],
-    "stars": 5557,
-    "ultimaActualizacion": "2026-11-11T23:57:47Z",
+    "stars": 5589,
+    "ultimaActualizacion": "2026-11-26T01:03:14Z",
     "licencia": "MIT",
     "lenguaje": "Rust",
-    "issuesAbiertos": 123,
+    "issuesAbiertos": 129,
     "mantenedorActivo": null,
     "nivelMantenimiento": null,
     "healthScore": null,
-    "metricasTomadasEn": "2026-11-13T21:00:46Z",
+    "metricasTomadasEn": "2026-11-30T19:07:46Z",
     "ideas": [
       {
         "tipo": "docker",
